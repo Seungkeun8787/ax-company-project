@@ -1,0 +1,9 @@
+# 원본 발표자료와 비밀 정보는 올리지 않는다
+아이디어.pptx
+*.pptx
+.env
+.env.*
+*.key
+.claude/settings.local.json
+__pycache__/
+.DS_Store
